@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFB26B"/>
+      <stop offset="0.55" stop-color="#FF7A7A"/>
+      <stop offset="1" stop-color="#6EC6CA"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="22%" cy="22%" r="55%">
+      <stop offset="0" stop-color="#FFE69A" stop-opacity="1"/>
+      <stop offset="0.6" stop-color="#FFE69A" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#FFE69A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="520" fill="url(#g)"/>
+  <circle cx="340" cy="160" r="260" fill="url(#sun)"/>
+
+  <path d="M0,360 C240,310 420,430 680,370 C940,310 1120,260 1340,300 C1460,326 1540,380 1600,360 L1600,520 L0,520 Z"
+        fill="#ffffff" fill-opacity="0.22"/>
+  <path d="M0,410 C260,330 470,490 720,430 C960,372 1140,330 1360,360 C1490,380 1560,440 1600,420 L1600,520 L0,520 Z"
+        fill="#ffffff" fill-opacity="0.18"/>
+
+  <!-- Beach ball -->
+  <g transform="translate(1320 150)">
+    <circle cx="0" cy="0" r="86" fill="#ffffff" fill-opacity="0.96"/>
+    <path d="M0,0 L0,-86 A86,86 0 0,1 74,43 Z" fill="#FF7A7A"/>
+    <path d="M0,0 L74,43 A86,86 0 0,1 -74,43 Z" fill="#6EC6CA"/>
+    <path d="M0,0 L-74,43 A86,86 0 0,1 0,-86 Z" fill="#8BE28B"/>
+    <circle cx="0" cy="0" r="14" fill="#ffffff"/>
+  </g>
+
+  <!-- Palm -->
+  <g transform="translate(170 320)">
+    <path d="M110,190 C135,120 138,70 110,0" stroke="#7C4A2D" stroke-width="18" stroke-linecap="round" fill="none"/>
+    <path d="M105,18 C25,-5 -5,-55 10,-105 C68,-92 98,-50 110,0 Z" fill="#8BE28B" fill-opacity="0.9"/>
+    <path d="M116,15 C195,-5 265,-45 300,-95 C238,-96 180,-70 110,0 Z" fill="#6EC6CA" fill-opacity="0.85"/>
+    <path d="M110,0 C70,-55 58,-125 84,-180 C140,-150 145,-85 110,0 Z" fill="#8BE28B" fill-opacity="0.85"/>
+    <circle cx="110" cy="34" r="8" fill="#7C4A2D"/>
+  </g>
+
+  <g>
+    <text x="800" y="210" text-anchor="middle" font-family="Verdana, Arial, sans-serif"
+          font-size="56" font-weight="800" fill="#ffffff">Summer HealthCheck</text>
+    <text x="800" y="262" text-anchor="middle" font-family="Verdana, Arial, sans-serif"
+          font-size="26" font-weight="700" fill="rgba(255,255,255,.92)">A club-style health mini app</text>
+  </g>
+</svg>
